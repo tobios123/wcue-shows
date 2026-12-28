@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "places": [
+  {
+   "name": "Madhouse",
+   "shows": [
+    {
+     "name": "Soos_v4",
+     "file": "Madhouse/Soos_v4-1cdaa004.json",
+     "size": 118260,
+     "date": 1798475661,
+     "sha256": "1cdaa00402a4ec5296238e6c5f15030f05f2475a748d1c4a4afbf34f9d616892"
+    }
+   ]
+  }
+ ]
+}
